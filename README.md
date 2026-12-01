@@ -4,6 +4,19 @@
 
 ---
 
+
+## 🖼️ پیش‌نمایش و معماری
+
+<p align="center">
+  <img src="assets/popup_ui.png" alt="SESS Shirazu Auto Login Popup UI" width="340" />
+</p>
+
+<p align="center">
+  <img src="assets/auth_flow.svg" alt="SESS Shirazu Auto Login Architecture" width="92%" />
+</p>
+
+---
+
 ## ⚡ قابلیت‌های کلیدی
 
 - **رمزنگاری کلمه عبور با Web Crypto API:** کلمه عبور به هیچ وجه به صورت متن ساده (Plaintext) ذخیره نمی‌شود؛ بلکه با الگوریتم استاندارد AES-GCM (۲۵۶ بیتی) و IV تصادفی در سطح محلی رمزگذاری شده و فقط هنگام لاگین در حافظه موقت رمزگشایی می‌گردد.
