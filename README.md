@@ -11,9 +11,14 @@
   <img src="assets/popup_ui.png" alt="SESS Shirazu Auto Login Popup UI" width="340" />
 </p>
 
-<p align="center">
-  <img src="assets/auth_flow.svg" alt="SESS Shirazu Auto Login Architecture" width="92%" />
-</p>
+```mermaid
+flowchart LR
+    A[Popup Credentials<br/>AES-GCM 256-bit + IV] --> B[document_start<br/>In-Memory Decrypt &lt;10ms]
+    B --> C{Captcha Active?}
+    C -->|No| D[Instant Auto-Login]
+    C -->|Yes| E[Service Worker<br/>Clear Stale Session Cookies]
+    E --> B
+```
 
 ---
 
